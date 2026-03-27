@@ -1,0 +1,34 @@
+.env.local
+node_modules/
+.next/
+.DS_Store
+
+# Legacy nested Next app (has its own .git) — use root app/
+monitor-app/
+
+# Local skill copies / agent tooling
+skills/
+.agents/
+.factory/
+.claude/
+.codebuddy/
+.commandcode/
+.continue/
+.crush/
+.goose/
+.junie/
+.kilocode/
+.kiro/
+.kode/
+.mcpjam/
+.mux/
+.neovate/
+.openhands/
+.pi/
+.pochi/
+.qoder/
+.qwen/
+.roo/
+.trae/
+.windsurf/
+.zencoder/
